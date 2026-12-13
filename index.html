@@ -31,7 +31,7 @@ const employees=[
 {id:'NG-1006',name:'Hina',dept:'Sales',title:'Sales Associate',status:'Present',in:'09:05 AM',out:'—'}
 ];
 let current=null,activePage='Overview';
-let state=JSON.parse(localStorage.getItem('ng360_demo_state')||'null')||{
+let state;try{state=JSON.parse(localStorage.getItem('ng360_demo_state')||'null')}catch(err){console.warn('Saved demo data was invalid. Starting with fresh demo data.',err);localStorage.removeItem('ng360_demo_state');state=null}state=state||{
 leaves:[{id:1,employee:'Sara',type:'Annual Leave',from:'2026-12-18',to:'2026-12-19',days:2,reason:'Family commitment',status:'Pending'},{id:2,employee:'Ali',type:'Sick Leave',from:'2026-12-10',to:'2026-12-10',days:1,reason:'Not feeling well',status:'Approved'}],
 complaints:[{id:'NGC-2401',employee:'Ahmad',category:'Workplace Conflict',title:'Team communication concern',priority:'Medium',status:'Under Review',date:'2026-12-11',description:'A concern regarding communication and coordination within the team.'},{id:'NGC-2402',employee:'Sara',category:'Workload',title:'Workload distribution',priority:'Low',status:'Pending',date:'2026-12-12',description:'Request to review the distribution of weekly tasks.'}],
 notes:[],attendance:employees.map(e=>({...e,date:'2026-12-14'}))
