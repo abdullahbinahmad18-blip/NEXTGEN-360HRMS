@@ -1,0 +1,1 @@
+{"name":"nextgen360","version":"1.0.0","scripts":{"start":"node server.js","reset":"node -e \"require('fs').rmSync('data.db',{force:true});console.log('Demo data removed; run npm start to reseed')\""},"dependencies":{"bcryptjs":"^2.4.3","better-sqlite3":"^11.5.0","express":"^4.19.2","express-session":"^1.18.0"}}
