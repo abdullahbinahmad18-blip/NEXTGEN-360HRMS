@@ -12,6 +12,42 @@
 
 /* Enterprise dashboard visual layer */
 .eyebrow{display:block;font-size:10px;font-weight:800;letter-spacing:1.7px;opacity:.8;margin-bottom:8px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:16px}.welcome-date{font-size:12px;font-weight:700;white-space:nowrap;background:#ffffff20;padding:10px 13px;border-radius:11px}.chart-bars{display:grid;gap:15px;padding:7px 0}.chart-label{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin-bottom:7px}.chart-label span{color:var(--muted)}.chart-track{height:9px;background:#e9eef5;border-radius:20px;overflow:hidden}.chart-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#426fe8,#27b8ad)}.snapshot-list>div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #edf0f5;font-size:13px}.snapshot-list>div:last-child{border:0}.snapshot-list span{color:var(--muted)}.activity-row{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid #edf0f5;font-size:12px}.activity-row:last-child{border:0}.activity-row i{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#2bb6a9;margin-top:5px}.activity-row b,.activity-row small{display:block}.activity-row small{color:var(--muted);margin-top:4px}.action-list,.quick-actions{display:grid;gap:8px}.action-item{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border:1px solid #e8edf4;border-radius:11px;padding:12px}.action-item:hover{background:#f5f8fc}.action-item b,.action-item small{display:block}.action-item small{font-size:11px;color:var(--muted);margin-top:4px}.quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-actions button{width:100%}@media(max-width:700px){.welcome{align-items:flex-start;flex-direction:column}.quick-actions{grid-template-columns:1fr}}
+
+/* NEXTGEN 360° SIGNATURE EDITION */
+:root{--navy:#111b24;--blue:#b7f34a;--teal:#38b6a0;--bg:#f2f0e9;--surface:#fffefa;--ink:#17232c;--muted:#78827e;--line:#e4e5dc;--soft:#edf5df;--green:#287a58;--amber:#b87928;--red:#b94b43;--shadow:0 16px 42px #18251d0d}
+body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.12px}
+.shell{min-height:100vh;background:var(--bg)}.sidebar{background:#111b24;color:#f7f8ef;border-right:1px solid #25343a;padding:26px 18px;box-shadow:12px 0 35px #111b2410}
+.sidebar .brand{color:#f7f8ef;font-size:22px;letter-spacing:-1.2px}.sidebar .brand span{color:#b7f34a}
+.user-chip{background:#1b2a31;border:1px solid #314149;border-radius:15px;padding:14px;margin:27px 0 25px}.user-chip b{color:#f7f8ef}.user-chip span{color:#b7c4bb}
+.nav-label{color:#84958e;font-size:10px;letter-spacing:2px;font-weight:900}.nav-list{gap:6px}
+.nav-list button,.nav-list a{border-radius:10px;color:#bdc9c1;background:transparent;padding:11px 12px;transition:.2s}
+.nav-list button:hover,.nav-list a:hover{background:#23343a;color:#fff;transform:translateX(3px)}
+.nav-list .active,.nav-list button.active{background:#b7f34a;color:#142018;font-weight:900;box-shadow:0 7px 18px #b7f34a22}
+.main{padding:0 34px 42px;min-width:0}.topbar{background:var(--bg);border-bottom:1px solid #dfe1d8;padding:24px 0 20px;margin-bottom:25px;position:sticky;top:0;z-index:5}
+.topbar h1{font-size:25px;font-weight:850;letter-spacing:-1px;color:#14232a}.top-actions{gap:9px}.top-actions button{border-radius:9px;font-size:12px}
+button{background:#182a31;color:#f8faef;border-radius:9px;box-shadow:none}button:hover{background:#263d3e;filter:none;transform:translateY(-2px)}
+button.secondary{background:#fffefa;color:#25353a;border:1px solid #dfe3d8}button.secondary:hover{background:#edf5df}
+button.success{background:#287a58}button.danger{background:#b94b43}
+input,select,textarea{border:1px solid #dfe2d8;border-radius:9px;background:#fffefa;color:#17232c}
+input:focus,select:focus,textarea:focus{border-color:#8bbd39;box-shadow:0 0 0 3px #b7f34a35}
+.card,.panel,.stat-card,.metric-card,.table-wrap{background:var(--surface);border:1px solid #e3e4dc;border-radius:16px;box-shadow:0 8px 26px #1a29200a}
+.stat-card,.metric-card{position:relative;overflow:hidden}.stat-card:after,.metric-card:after{content:"";position:absolute;width:54px;height:54px;border:1px solid #b7f34a;border-radius:50%;right:-23px;top:-23px;opacity:.65}
+.welcome{background:#172a30!important;color:#f8faef!important;border:1px solid #30453f!important;border-radius:18px;padding:25px!important;position:relative;overflow:hidden}
+.welcome:after{content:"360°";position:absolute;right:22px;bottom:-34px;font-size:110px;font-weight:950;letter-spacing:-10px;color:#b7f34a;opacity:.10;pointer-events:none}
+.welcome h2,.welcome h3,.welcome p{color:inherit}.badge,.pill{border-radius:6px;font-weight:800;letter-spacing:.2px}
+table{border-collapse:separate;border-spacing:0}th{background:#f0f2e9;color:#53615a;text-transform:uppercase;font-size:10px;letter-spacing:1px}
+td,th{border-bottom:1px solid #e9eae3;padding:12px 13px}tr:hover td{background:#fbfcf6}
+.login-wrap{background:#111b24;position:relative;overflow:hidden;padding:30px}
+.login-wrap:before{content:"";position:absolute;width:620px;height:620px;border:1px solid #b7f34a33;border-radius:50%;right:-170px;top:-260px;box-shadow:0 0 0 55px #b7f34a08,0 0 0 110px #b7f34a06}
+.login-wrap:after{content:"NEXTGEN / PEOPLE SYSTEMS / 360°";position:absolute;bottom:28px;left:34px;color:#8a9a8e;font-size:10px;letter-spacing:3px;font-weight:800}
+.login{position:relative;z-index:1;width:min(470px,100%);background:#f8f8f0;border:1px solid #dce4d5;border-radius:22px;padding:38px;box-shadow:0 35px 100px #0005}
+.login .brand{font-size:30px;color:#14232a}.login .brand span{color:#719e27}.login h1{font-size:34px;letter-spacing:-1.6px;color:#17272c;margin:24px 0 5px}
+.login .sub{color:#718078}.login form button{width:100%;margin-top:12px;background:#b7f34a;color:#17251d;font-weight:900;padding:14px}.login form button:hover{background:#a8e33c}
+.demo-box{background:#edf1e5;border:1px solid #dce4d1;border-radius:12px;padding:14px;color:#435148;line-height:1.9}.demo-box>b:first-child{color:#26392e;letter-spacing:1.5px}
+.avatar{background:#b7f34a;color:#18251c;font-weight:900}
+@media(max-width:900px){.main{padding:0 18px 30px}.topbar{padding-top:18px}.sidebar{padding:18px 12px}}
+@media(max-width:700px){.login-wrap:after{display:none}.login{padding:27px}.main{padding:0 13px 25px}.topbar{position:static;align-items:flex-start;gap:12px}.top-actions{flex-wrap:wrap}}
+
 </style></head><body>
 <section id="loginScreen" class="login-wrap"><div class="login"><div class="brand">NEXTGEN <span>360°</span></div><h1>Welcome back</h1><p class="sub">Transforming HR. Empowering People.</p><form id="loginForm"><label class="field-label">USERNAME</label><input id="username" autocomplete="username" placeholder="Enter username" required><label class="field-label">PASSWORD</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter password" required><div style="display:flex;align-items:center;gap:8px;margin-top:8px"><input id="showPass" type="checkbox" style="width:auto;margin:0"><label for="showPass" class="small muted">Show password</label></div><div id="loginError" class="error"></div><button type="submit">Sign in to HRMS</button></form><div class="demo-box"><b>DEMO ACCESS</b><br>Employee: <b>ahmad</b> / <b>Ahmad@Mkt#2026</b><br>HR Manager: <b>admin_manager</b> / <b>Manager@HR#2026</b><br>HR Officer: <b>hr_officer</b> / <b>Officer@HR#2026</b><br><span class="muted">Presentation prototype only. Demo data is stored in this browser.</span></div></div></section>
 <div id="app" class="shell hidden"><aside class="sidebar"><div class="brand">NEXTGEN <span>360°</span></div><div class="user-chip"><b id="sideName">User</b><span id="sideRole" class="small">Role</span></div><div class="nav-label">WORKSPACE</div><div id="navList" class="nav-list"></div></aside><main class="main"><header class="topbar"><h1 id="pageTitle">Dashboard</h1><div class="top-actions"><span class="muted small" id="today"></span><button type="button" class="secondary" onclick="showPage('QR Scanner')" style="font-weight:800;border-color:#54d8d0;color:#147b83">▧ QR Scanner</button><div class="avatar" id="avatar">A</div><button class="secondary" id="themeToggle" onclick="toggleTheme()">☾ Dark</button><button class="secondary" onclick="logout()">Logout</button></div></header><div id="content"></div></main></div>
